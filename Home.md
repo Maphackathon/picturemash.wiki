@@ -28,7 +28,7 @@
 ## Use case: Early Modern Thames imagery
 
 * [#maphackathon Pinterest board](https://uk.pinterest.com/colingreenstree/maphackathon/) [819 pins, as of 29/01/2017, 15:21]
-* At the February 11-12, 2017 hack pull image data on Early Modern Thames theme from The National Archives (UK) and from the British Library as demonstration of the use case using multiple APIs
+* At the February 11th-12th, 2017 hack, pull image data on Early Modern Thames theme from The National Archives (UK) and from the British Library as demonstration of the use case using multiple APIs
 
 
 

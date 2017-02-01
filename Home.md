@@ -10,6 +10,10 @@
 * [#maphackathon Pinterest board](https://uk.pinterest.com/colingreenstree/maphackathon/) [819 pins, as of 29/01/2017, 15:21]
 * At the February 11th-12th, 2017 hack, pull image data on Early Modern Thames theme from The National Archives (UK) and from the British Library as demonstration of the use case using multiple APIs
 
+## Inspiration
+
+* Community correction & annotation of automatically pre-processed data: [NYPL Labs Building Inspector](https://github.com/nypl-spacetime/building-inspector)
+
 ## Proposed functionality & process flow
 
 * Images pulled from multiple repositories to cloud based picturemash repository via APIs, using automated recognition of content & geolocation, with community added precise geolocation, thematic tags, dates and date ranges
@@ -25,10 +29,6 @@
 * Community addition or correction of pre-processed geolocation data per pin or image
 * Community addition or correction of tagging of pre-processed pins or images
 * Community affition or correction of dating and periodicisation of pre-processed pins or images
-
-## Inspiration
-
-* Community correction & annotation of automatically pre-processed data: [NYPL Labs Building Inspector](https://github.com/nypl-spacetime/building-inspector)
 
 
 

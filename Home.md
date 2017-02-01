@@ -1,3 +1,15 @@
+## Value Proposition:
+
+* Enable the creation of single image repository on the fly, sourced from multiple public and private repositories
+* Provide enhanced productivity in the creation of such on the fly repositories through the use of algorithmic and pattern driven searches of image metadata and images themselves
+* Provide date and period search functionality using confidence intervals around assigned dates and periods
+* Provide mapping functionality to tie images to rigorous geolocation, with confidence intervals placed on the geolocation point
+
+## Use case: Early Modern Thames imagery
+
+* [#maphackathon Pinterest board](https://uk.pinterest.com/colingreenstree/maphackathon/) [819 pins, as of 29/01/2017, 15:21]
+* At the February 11th-12th, 2017 hack, pull image data on Early Modern Thames theme from The National Archives (UK) and from the British Library as demonstration of the use case using multiple APIs
+
 ## Proposed functionality & process flow
 
 * Images pulled from multiple repositories to cloud based picturemash repository via APIs, using automated recognition of content & geolocation, with community added precise geolocation, thematic tags, dates and date ranges
@@ -17,18 +29,6 @@
 ## Inspiration
 
 * Community correction & annotation of automatically pre-processed data: [NYPL Labs Building Inspector](https://github.com/nypl-spacetime/building-inspector)
-
-## Value Proposition:
-
-* Enable the creation of single image repository on the fly, sourced from multiple public and private repositories
-* Provide enhanced productivity in the creation of such on the fly repositories through the use of algorithmic and pattern driven searches of image metadata and images themselves
-* Provide date and period search functionality using confidence intervals around assigned dates and periods
-* Provide mapping functionality to tie images to rigorous geolocation, with confidence intervals placed on the geolocation point
-
-## Use case: Early Modern Thames imagery
-
-* [#maphackathon Pinterest board](https://uk.pinterest.com/colingreenstree/maphackathon/) [819 pins, as of 29/01/2017, 15:21]
-* At the February 11th-12th, 2017 hack, pull image data on Early Modern Thames theme from The National Archives (UK) and from the British Library as demonstration of the use case using multiple APIs
 
 
 
